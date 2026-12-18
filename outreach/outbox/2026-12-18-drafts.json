@@ -1,0 +1,62 @@
+[
+  {
+    "business": "Quigley & Partners",
+    "to": "office@quigleyandpartners.co.uk",
+    "subject": "Quick note on Quigley & Partners's website",
+    "bodyText": "Hi,\n\nI'm Mani from Rogue.\n\nWe look for solid businesses that still look stuck online - and Quigley & Partners stood out.\n\nStokesley independent financial advisers on the Business Park - and quigleyandpartners.co.uk still ships as XHTML 1.0 Transitional with no viewport meta, still declares charset=ISO-8859-1, still opens with <!--[if lte IE 6]>, and still loads jquery-1.6.2 beside office@quigleyandpartners.co.uk. Working North Yorkshire IFA practice; a public site still defending Internet Explorer 6-era markup with a 2011-vintage jQuery build.\n\nIf useful, I'll send a short 3-point teardown over email - what's dated, what's costing you, and the first fix. No call required.\n\nReply YES and I'll send it."
+  },
+  {
+    "business": "Ryeburn of Helmsley",
+    "to": "info@ryeburn.com",
+    "subject": "Quick note on Ryeburn of Helmsley's website",
+    "bodyText": "Hi,\n\nI'm Mani from Rogue.\n\nWe look for solid businesses that still look stuck online - and Ryeburn of Helmsley stood out.\n\nHelmsley ice cream and chocolate makers on Cleveland Way - and ryeburn.com still ships as XHTML 1.0 Transitional with charset=ISO-8859-1, still lays out the homepage in fixed-width HTML tables, still carries Copyright 2005 in the footer, and the contact page still publishes Fax: +44 (0)1439 770821 beside info@ryeburn.com. Award-winning North Yorkshire food producer; a public shopfront still framed like an early-2000s brochure with a live fax line.\n\nIf useful, I'll send a short 3-point teardown over email - what's dated, what's costing you, and the first fix. No call required.\n\nReply YES and I'll send it."
+  },
+  {
+    "business": "Nick Brundall Solicitors",
+    "to": "nick@nickbrundallsolicitors.co.uk",
+    "subject": "Quick note on Nick Brundall Solicitors's website",
+    "bodyText": "Hi,\n\nI'm Mani from Rogue.\n\nWe look for solid businesses that still look stuck online - and Nick Brundall Solicitors stood out.\n\nGuisborough solicitors on Chaloner Street - and nickbrundallsolicitors.co.uk still declares charset=ISO-8859-1, still opens with <!--[if lt IE 7]> / <!--[if IE 7]> / <!--[if IE 8]> forks, and the contact page still publishes Fax 01287 632874 beside nick@nickbrundallsolicitors.co.uk. Local North Yorkshire practice; a public site still scaffolding for Internet Explorer 6/7-era browsers with a live fax line.\n\nIf useful, I'll send a short 3-point teardown over email - what's dated, what's costing you, and the first fix. No call required.\n\nReply YES and I'll send it."
+  },
+  {
+    "business": "Straight Ledger",
+    "to": "info@straightledger.co.uk",
+    "subject": "Quick note on Straight Ledger's website",
+    "bodyText": "Hi,\n\nI'm Mani from Rogue.\n\nWe look for solid businesses that still look stuck online - and Straight Ledger stood out.\n\nMorley / West Yorkshire bookkeeping and accounts support - and straightledger.co.uk still ships as XHTML 1.1 beside info@straightledger.co.uk. Working local practice; a public homepage still locked to an early-2000s XHTML 1.1 document type.\n\nIf useful, I'll send a short 3-point teardown over email - what's dated, what's costing you, and the first fix. No call required.\n\nReply YES and I'll send it."
+  },
+  {
+    "business": "Hadfield Roofing & Cladding",
+    "to": "info@hadfield-roofing.co.uk",
+    "subject": "Quick note on Hadfield Roofing's website",
+    "bodyText": "Hi,\n\nI'm Mani from Rogue.\n\nWe look for solid businesses that still look stuck online - and Hadfield Roofing stood out.\n\nMexborough roofing and cladding contractors - and hadfield-roofing.co.uk still opens with <!--[if lt IE 7]> / <!--[if IE 7]> / <!--[if IE 8]> forks and still loads jquery/1.11.2 beside info@hadfield-roofing.co.uk. Working South Yorkshire trade firm; a public site still defending Internet Explorer 6-era conditional comments with a mid-2010s jQuery build.\n\nIf useful, I'll send a short 3-point teardown over email - what's dated, what's costing you, and the first fix. No call required.\n\nReply YES and I'll send it."
+  },
+  {
+    "business": "Inglebys Estate Agents",
+    "to": "enquiries@inglebysestateagents.com",
+    "subject": "Quick note on Inglebys Estate Agents's website",
+    "bodyText": "Hi,\n\nI'm Mani from Rogue.\n\nWe look for solid businesses that still look stuck online - and Inglebys Estate Agents stood out.\n\nSaltburn and Loftus estate agents - and inglebysestateagents.com still opens with <!--[if lte IE 8]> / <!--[if lt IE 9]> forks and still declares X-UA-Compatible content for IE 8, 9 and 11 beside enquiries@inglebysestateagents.com. Local Teesside / North Yorkshire agency; a public front end still scaffolding for Internet Explorer 8-era browsers.\n\nIf useful, I'll send a short 3-point teardown over email - what's dated, what's costing you, and the first fix. No call required.\n\nReply YES and I'll send it."
+  },
+  {
+    "business": "McGarry & Co Solicitors",
+    "to": "office@mbmcgarry.co.uk",
+    "subject": "Quick note on McGarry & Co's website",
+    "bodyText": "Hi,\n\nI'm Mani from Rogue.\n\nWe look for solid businesses that still look stuck online - and McGarry & Co stood out.\n\nLeyburn solicitors covering Wensleydale - and mbmcgarry.co.uk still publishes office fax lines as f. 01969 667 666 and f. 01969 621 231 beside office@mbmcgarry.co.uk. Established North Yorkshire practice; contact details that still treat fax as day-one infrastructure.\n\nIf useful, I'll send a short 3-point teardown over email - what's dated, what's costing you, and the first fix. No call required.\n\nReply YES and I'll send it."
+  },
+  {
+    "business": "Lawson & Co Chartered Accountants",
+    "to": "info@lawsonco.co.uk",
+    "subject": "Quick note on Lawson & Co's website",
+    "bodyText": "Hi,\n\nI'm Mani from Rogue.\n\nWe look for solid businesses that still look stuck online - and Lawson & Co stood out.\n\nStokesley chartered accountants at Skutterskelfe - and lawsonco.co.uk still publishes Fax: 01642 717695 beside info@lawsonco.co.uk on the live homepage. Long-standing North Yorkshire practice; a public contact strip that still leads with a live fax line as day-one kit.\n\nIf useful, I'll send a short 3-point teardown over email - what's dated, what's costing you, and the first fix. No call required.\n\nReply YES and I'll send it."
+  },
+  {
+    "business": "Merlin Packaging",
+    "to": "enquiries@merlinpackaging.co.uk",
+    "subject": "Quick note on Merlin Packaging's website",
+    "bodyText": "Hi,\n\nI'm Mani from Rogue.\n\nWe look for solid businesses that still look stuck online - and Merlin Packaging stood out.\n\nKnottingley / Pontefract contract packing on Langthwaite Grange - and merlinpackaging.co.uk still publishes Fax: 01977 644214 beside enquiries@merlinpackaging.co.uk. Working West Yorkshire packaging house; a public contact block that still treats fax as day-one infrastructure.\n\nIf useful, I'll send a short 3-point teardown over email - what's dated, what's costing you, and the first fix. No call required.\n\nReply YES and I'll send it."
+  },
+  {
+    "business": "Hattersleys Solicitors",
+    "to": "enquiries@hattersleys.co.uk",
+    "subject": "Quick note on Hattersleys Solicitors's website",
+    "bodyText": "Hi,\n\nI'm Mani from Rogue.\n\nWe look for solid businesses that still look stuck online - and Hattersleys Solicitors stood out.\n\nMexborough solicitors on Hope Street - and hattersleys.co.uk still publishes Fax: 01709 584129 beside enquiries@hattersleys.co.uk on the live contact page. Local South Yorkshire practice; contact details that still treat fax as day-one infrastructure.\n\nIf useful, I'll send a short 3-point teardown over email - what's dated, what's costing you, and the first fix. No call required.\n\nReply YES and I'll send it."
+  }
+]
