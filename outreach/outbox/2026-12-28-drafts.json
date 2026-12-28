@@ -1,0 +1,62 @@
+[
+  {
+    "business": "Wise Solicitors",
+    "to": "info@wise-solicitors.co.uk",
+    "subject": "Quick note on Wise Solicitors's website",
+    "bodyText": "Hi,\n\nI'm Mani from Rogue.\n\nWe look for solid businesses that still look stuck online - and Wise Solicitors stood out.\n\nMarket Weighton personal-injury practice - and wise-solicitors.co.uk still has no viewport meta, still opens with <!--[if lt IE 7]> / IE 7 / IE 8 forks, and still loads jquery-1.6.2.min.js beside info@wise-solicitors.co.uk. Working East Yorkshire firm; a public front end still defending Internet Explorer-era markup with a 2011-vintage jQuery build and no mobile viewport.\n\nIf useful, I'll send a short 3-point teardown over email - what's dated, what's costing you, and the first fix. No call required.\n\nReply YES and I'll send it."
+  },
+  {
+    "business": "HPE Print",
+    "to": "sales@hpeprint.co.uk",
+    "subject": "Quick note on HPE Print's website",
+    "bodyText": "Hi,\n\nI'm Mani from Rogue.\n\nWe look for solid businesses that still look stuck online - and HPE Print stood out.\n\nPickering full-colour printers for Ryedale and Malton - and hpeprint.co.uk still ships as an Adobe Muse site with no viewport meta, still opens with <!--[if lt IE 9]>, and still pins jquery-1.8.3.min.js beside sales@hpeprint.co.uk. Working North Yorkshire print shop; a public site still framed like a Muse brochure with a 2012-vintage jQuery build and no mobile viewport.\n\nIf useful, I'll send a short 3-point teardown over email - what's dated, what's costing you, and the first fix. No call required.\n\nReply YES and I'll send it."
+  },
+  {
+    "business": "Richardson and Smith",
+    "to": "email@richardsonandsmith.co.uk",
+    "subject": "Quick note on Richardson and Smith's website",
+    "bodyText": "Hi,\n\nI'm Mani from Rogue.\n\nWe look for solid businesses that still look stuck online - and Richardson and Smith stood out.\n\nWhitby chartered surveyors and estate agents on Victoria Square - and richardsonandsmith.co.uk still declares charset=iso-8859-1, and the contact page still publishes Fax (01947) 820594 beside email@richardsonandsmith.co.uk. Long-standing North Yorkshire practice; a public contact path still locked to a legacy charset with a live fax line as day-one kit.\n\nIf useful, I'll send a short 3-point teardown over email - what's dated, what's costing you, and the first fix. No call required.\n\nReply YES and I'll send it."
+  },
+  {
+    "business": "Waddington & Ledger Print",
+    "to": "info@wlprint.co.uk",
+    "subject": "Quick note on Waddington & Ledger Print's website",
+    "bodyText": "Hi,\n\nI'm Mani from Rogue.\n\nWe look for solid businesses that still look stuck online - and Waddington & Ledger Print stood out.\n\nElland packaging and POS printers on Lacy Way - and the live get-touch page still opens with <!--[if lt IE 7]> / IE 7 / IE 8 / IE 9 forks, still carries Yoast SEO plugin v2.3.4 scaffolding, and still routes day-one enquiries to info@wlprint.co.uk. Serious Calderdale print manufacturer; a public contact path still defending Internet Explorer-era markup with mid-2010s WordPress tooling.\n\nIf useful, I'll send a short 3-point teardown over email - what's dated, what's costing you, and the first fix. No call required.\n\nReply YES and I'll send it."
+  },
+  {
+    "business": "Harrowells",
+    "to": "advice@harrowells.co.uk",
+    "subject": "Quick note on Harrowells's website",
+    "bodyText": "Hi,\n\nI'm Mani from Rogue.\n\nWe look for solid businesses that still look stuck online - and Harrowells stood out.\n\nThirsk solicitors on Finkle Street - and the live Thirsk contact page still opens with <!--[if IE 8]>, still loads jquery/1.11.1, and still publishes Fax: 01845 522799 beside advice@harrowells.co.uk. Established North Yorkshire practice; a public office page still carrying Internet Explorer 8 scaffolding with a live fax line.\n\nIf useful, I'll send a short 3-point teardown over email - what's dated, what's costing you, and the first fix. No call required.\n\nReply YES and I'll send it."
+  },
+  {
+    "business": "Assured Accountancy",
+    "to": "andybullard@assuredaccountancy.co.uk",
+    "subject": "Quick note on Assured Accountancy's website",
+    "bodyText": "Hi,\n\nI'm Mani from Rogue.\n\nWe look for solid businesses that still look stuck online - and Assured Accountancy stood out.\n\nDriffield and Hornsea accountants - and assuredaccountancy.co.uk still ships as XHTML 1.0 Transitional beside andybullard@assuredaccountancy.co.uk. Working East Yorkshire practice; a public front end still framed in early-2000s XHTML brochure markup.\n\nIf useful, I'll send a short 3-point teardown over email - what's dated, what's costing you, and the first fix. No call required.\n\nReply YES and I'll send it."
+  },
+  {
+    "business": "Hindsight Accountants",
+    "to": "info@hindsightaccountants.co.uk",
+    "subject": "Quick note on Hindsight Accountants's website",
+    "bodyText": "Hi,\n\nI'm Mani from Rogue.\n\nWe look for solid businesses that still look stuck online - and Hindsight Accountants stood out.\n\nRichmond accountants on Finkle Street - and hindsightaccountants.co.uk still loads jquery/1.8.3 beside info@hindsightaccountants.co.uk. Working North Yorkshire practice; a public site still carrying a 2012-vintage jQuery build as day-one kit.\n\nIf useful, I'll send a short 3-point teardown over email - what's dated, what's costing you, and the first fix. No call required.\n\nReply YES and I'll send it."
+  },
+  {
+    "business": "Thomas May Bespoke",
+    "to": "info@thomasmaybespoke.com",
+    "subject": "Quick note on Thomas May Bespoke's website",
+    "bodyText": "Hi,\n\nI'm Mani from Rogue.\n\nWe look for solid businesses that still look stuck online - and Thomas May Bespoke stood out.\n\nNorthallerton architectural joinery at Leeming Bar - and thomasmaybespoke.co.uk still loads jquery/1.7.1 beside info@thomasmaybespoke.com. Serious North Yorkshire joinery manufacturer; a public front end still pinned to a 2011-vintage jQuery build.\n\nIf useful, I'll send a short 3-point teardown over email - what's dated, what's costing you, and the first fix. No call required.\n\nReply YES and I'll send it."
+  },
+  {
+    "business": "Jet Print",
+    "to": "jetprint@hotmail.co.uk",
+    "subject": "Quick note on Jet Print's website",
+    "bodyText": "Hi,\n\nI'm Mani from Rogue.\n\nWe look for solid businesses that still look stuck online - and Jet Print stood out.\n\nWhitby Business Park litho and digital printers est.1987 - and jetprint-printers.co.uk still carries Copyright Jetprint 2008, still lists Tel/Fax: 01947 820270, and still routes day-one enquiries to jetprint@hotmail.co.uk. Working North Yorkshire print house; a public shopfront still locked to a 2008 brochure page with a shared Tel/Fax line and a Hotmail mailbox.\n\nIf useful, I'll send a short 3-point teardown over email - what's dated, what's costing you, and the first fix. No call required.\n\nReply YES and I'll send it."
+  },
+  {
+    "business": "Ullyott",
+    "to": "samantha@ullyott.co.uk",
+    "subject": "Quick note on Ullyott's website",
+    "bodyText": "Hi,\n\nI'm Mani from Rogue.\n\nWe look for solid businesses that still look stuck online - and Ullyott stood out.\n\nDriffield chartered accountants on George Street - and the live contact page still publishes Fax: 01377 272233 beside samantha@ullyott.co.uk. Established East Yorkshire practice; a public contact strip that still leads with a live fax line as day-one kit.\n\nIf useful, I'll send a short 3-point teardown over email - what's dated, what's costing you, and the first fix. No call required.\n\nReply YES and I'll send it."
+  }
+]
